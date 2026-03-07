@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+
+# Runtime outputs
+outputs/
+render_result/
+*.gif
+*.mp4
+
+
+# Local data / checkpoints / symlinks
+model_zoo/
+workdirs/
+config/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

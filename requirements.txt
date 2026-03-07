@@ -1,0 +1,31 @@
+# Core numerical stack
+numpy==1.22.0
+scipy==1.10.1
+
+# Deep learning (torch/torchvision/torchaudio are installed separately in README)
+transformers==4.31.0
+tokenizers==0.13.3
+sentencepiece==0.1.99
+accelerate==0.21.0
+
+# Vision / video IO
+opencv-python==4.8.1.78
+Pillow==10.0.1
+imageio==2.31.5
+imageio-ffmpeg==0.4.9
+matplotlib==3.7.5
+mediapy==1.2.2
+decord==0.6.0
+
+# Model components
+timm==0.6.13
+einops==0.6.1
+einops-exts==0.0.4
+
+# Utilities
+tqdm==4.66.1
+plyfile==1.0.3
+
+# Optional (needed when loading LoRA / k-bit models)
+peft==0.4.0
+bitsandbytes==0.41.0

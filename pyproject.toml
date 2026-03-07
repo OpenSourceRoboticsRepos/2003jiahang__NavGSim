@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llamavid"
+version = "1.0"
+description = "LLaMA-VID"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+]
+dependencies = [
+]
+
+[project.urls]
+"Homepage" = "https://llama-vid.github.io"
+"Bug Tracker" = "https://github.com/dvlab-research/LLaMA-VID/issues"
+
+[tool.setuptools.packages.find]
+include = ["llamavid*"]
+exclude = ["assets*", "benchmark*", "docs", "dist*", "playground*", "scripts*", "tests*", "4d-gaussians*", "model_zoo*", "workdirs*", "vlnce_baselines*", "pybind11*", "navid*"]
+
+[tool.wheel]
+exclude = ["assets*", "benchmark*", "docs", "dist*", "playground*", "scripts*", "tests*", "4d-gaussians*", "model_zoo*", "workdirs*", "vlnce_baselines*", "pybind11*", "navid*"]
